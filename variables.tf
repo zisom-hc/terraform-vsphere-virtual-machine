@@ -258,3 +258,9 @@ variable "enable_customization" {
   type        = bool
   default     = true
 }
+
+variable "wait_for_guest_net_timeout" {
+  description = "How long, in seconds, to wait for a routeable IP address after VM creation. Set to 0 to skip waiting (required for vcsim/simulator environments)."
+  type        = number
+  default     = 120
+}

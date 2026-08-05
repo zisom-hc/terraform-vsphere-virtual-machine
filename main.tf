@@ -69,7 +69,7 @@ resource "vsphere_virtual_machine" "this" {
     }
   }
 
-  wait_for_guest_net_timeout = 120
+  wait_for_guest_net_timeout = var.wait_for_guest_net_timeout
   dynamic "disk" {
     for_each = var.template != "" ? [0] : []
     content {
